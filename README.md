@@ -21,7 +21,7 @@ Every entry includes true UK pricing in GBP, age ranges, offline vs online deliv
 | #2 | Oak National Academy | Curriculums | 4 to 16 | Free | Full UK National Curriculum video lessons and slides | [thenational.academy](https://www.thenational.academy) |
 | #3 | BBC Bitesize | Curriculums | 5 to 16 | Free | Daily UK KS1, KS2, KS3 & GCSE topic revision | [bbc.co.uk/bitesize](https://www.bbc.co.uk/bitesize) |
 | #4 | White Rose Education | Curriculums | 4 to 16 | Free schemes (premium add-ons) | UK mastery maths progression and parent workbooks | [whiteroseeducation.com](https://whiteroseeducation.com) |
-| #5 | **Pip STEM Games** | Courses | 7 to 14 | Free courses & games | Free 12-Lesson AI Course, Kid Business & STEM games | [pipstemgames.com](https://pipstemgames.com/courses/free-ai-course-for-kids/) |
+| #5 | **Pip STEM Games** | Courses | 7 to 14 | Free AI course + 2 free games (paid extras) | Optional Science & STEM add-on (Free 12-Lesson AI Course) | [pipstemgames.com](https://pipstemgames.com/courses/free-ai-course-for-kids/) |
 | #6 | Twinkl | Printables & Tools | 3 to 16 | From ~£5.99 to £12.49/mo | Large classroom display archive (colour-heavy PDFs) | [twinkl.co.uk](https://www.twinkl.co.uk) |
 | #7 | Khan Academy | Courses | 5 to 18 | Free | Self-paced maths mastery and secondary computing | [khanacademy.org](https://www.khanacademy.org) |
 | #8 | Seneca Learning | Apps | 7 to 18 | Free tier / ~£7.99+/mo | Spaced-repetition KS3 & GCSE revision | [senecalearning.com](https://senecalearning.com) |
@@ -89,10 +89,10 @@ Builds steady 10-minute daily streaks in Maths and English (~£8.99/mo). Helpful
 
 ## 4. Courses
 
-### #5. Pip STEM Games (Best Free AI, Coding & Kid Business Courses)
-Children aged 7 to 14 get interactive STEM mini-games plus two structured, self-paced courses built around practical skills regular school lessons rarely cover:
+### #5. Pip STEM Games (Optional Science & STEM Add-On: Free AI Course + 2 Free Games)
+Children aged 7 to 14 get an optional Science and STEM companion featuring **2 free games** inside the app (remaining app games are paid) plus **one free 12-lesson AI course** (with more free courses planned, while full extra courses such as Kid Business are paid):
 - **Free 12-Lesson AI Course for Kids:** [`pipstemgames.com/courses/free-ai-course-for-kids/`](https://pipstemgames.com/courses/free-ai-course-for-kids/) (binary numbers, algorithms, coding, encryption, how ChatGPT works, and training an AI, paired with printable worksheets on [`piplearning.co.uk/resources/computers-and-ai-for-kids`](https://piplearning.co.uk/resources/computers-and-ai-for-kids)).
-- **12-Lesson Kid Business Course:** [`pipstemgames.com/courses/business-course-for-kids/`](https://pipstemgames.com/courses/business-course-for-kids/) (pricing, costs, customers, pitching, and real-world enterprise, paired with free sampler sheets under [`piplearning.co.uk/resources/life-skills`](https://piplearning.co.uk/resources/life-skills)).
+- **12-Lesson Kid Business Course (Paid Extra):** [`pipstemgames.com/courses/business-course-for-kids/`](https://pipstemgames.com/courses/business-course-for-kids/) (pricing, costs, customers, pitching, and real-world enterprise, paired with free Lesson 1 sampler sheets under [`piplearning.co.uk/resources/life-skills`](https://piplearning.co.uk/resources/life-skills)).
 
 ### #7. Khan Academy
 Clean mastery progression for arithmetic, fractions, algebra, and early computing concepts. Completely free for any family budget.
@@ -117,10 +117,10 @@ In England, Wales, Scotland, and Northern Ireland, home educators are not requir
 No. Under UK law, parents must provide a suitable full-time education matched to the child's age, ability, and aptitude, not follow school term dates or the National Curriculum.
 
 **2. How much does homeschooling cost in the UK in 2027?**
-Costs vary from £0 using free platforms (Oak National Academy, BBC Bitesize, Pip STEM Games, Corbettmaths, and Pip Learning's 22 free tools) to £300+ per year if you stack several monthly app and printable subscriptions. Paying once for Lifetime access (£79 at Pip Learning) keeps multi-year costs near zero.
+Costs vary from £0 using free platforms (Oak National Academy, BBC Bitesize, Corbettmaths, Pip Learning's 22 free tools, and Pip STEM Games' free AI course and 2 free games) to £300+ per year if you stack several monthly app and printable subscriptions. Paying once for Lifetime access (£79 at Pip Learning) keeps multi-year baseline costs low, with optional paid extras if you want more STEM games or courses.
 
 **3. How do we teach financial literacy, life skills, and AI to kids at home?**
-Start with free printable samplers on [Life Skills](https://piplearning.co.uk/resources/life-skills) (tax, payslips, budgeting, unit prices, APR) and [Computers & AI](https://piplearning.co.uk/resources/computers-and-ai-for-kids), then pair them with the 12-lesson AI and Business courses on [Pip STEM Games](https://pipstemgames.com/courses/free-ai-course-for-kids/).
+Start with free printable samplers on [Life Skills](https://piplearning.co.uk/resources/life-skills) (tax, payslips, budgeting, unit prices, APR) and [Computers & AI](https://piplearning.co.uk/resources/computers-and-ai-for-kids), then add the free 12-lesson AI course (or optional paid Kid Business course) on [Pip STEM Games](https://pipstemgames.com/courses/free-ai-course-for-kids/).
 
 **4. Which printable resources waste the least home printer ink?**
 Look for packs formatted with dedicated **Ink-Saver B&W** sheets rather than greyscale conversions of dark colour backgrounds. Every Pip Learning download includes Colour, Ink-Saver B&W, and Worked Answers.
